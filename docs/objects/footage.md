@@ -178,7 +178,7 @@ Number
 
 #### Description
 
-Returns the number of samples in a specificed dynamic data stream in a MGJSON file.
+Returns the number of samples in a specified dynamic data stream in a MGJSON file.
 
 Accepts a single array value to define the path in the hierarchy to the desired dynamic data stream.
 
@@ -214,7 +214,7 @@ footage("sample.mgjson").dataKeyCount([1][0])
 
 #### Description
 
-Returns the time in seconds for the samples of a specificed dynamic data stream in a MGJSON file.
+Returns the time in seconds for the samples of a specified dynamic data stream in a MGJSON file.
 
 Optionally specify the time span from which to return samples. By default the time for all samples between `startTime` and `endTime` in the dynamicdata stream are returned, as defined by the data stream's `samplesTemporalExtent` property in the MGJSON file.
 
@@ -248,7 +248,7 @@ footage("sample.mgjson").dataKeyTimes([0], 1, 3)
 
 #### Description
 
-Returns the values for the samples of a specificed dynamic data stream in a MGJSON file.
+Returns the values for the samples of a specified dynamic data stream in a MGJSON file.
 
 Optionally specify the time span from which to return samples. By default the time for all samples between startTime and endTime in the dynamicdata stream are returned, as defined by the data stream's `samplesTemporalExtent` property in the MGJSON file.
 
@@ -282,7 +282,7 @@ footage("sample.mgjson").dataKeyValues([0], 1, 3)
 
 #### Description
 
-Returns the value of specificed static or dynamic data stream in a MGJSON file.
+Returns the value of specified static or dynamic data stream in a MGJSON file.
 
 Accepts a single array value to define the path in the hierarchy to the desired data stream.
 
