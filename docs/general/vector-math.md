@@ -1,4 +1,4 @@
-# Vector Math
+<img width="1892" height="1912" alt="image" src="https://github.com/user-attachments/assets/5e1f8d9f-2730-4a0c-a59f-fc74fb0b1021" /># Vector Math
 
 Vector Math functions are global methods that perform operations on arrays, treating them as mathematical vectors.
 
@@ -61,7 +61,7 @@ Number or Array
 
 #### Example
 
-Ensure that a wiggled amount never exceeds the 0-100 range:
+Ensure that a wiggled amount never exceeds the 0-500 range:
 
 ```js
 const wiggled = wiggle(0.5, 500);
