@@ -31,7 +31,7 @@ HSLA Array (4-dimensional)
 #### Example:
 
 ```js
-rgbToHsl.effect("Change Color")("Color To Change")
+rgbToHsl(effect("Change Color")("Color To Change"))
 ```
 
 ---
