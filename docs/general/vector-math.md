@@ -1,4 +1,4 @@
-<img width="1892" height="1912" alt="image" src="https://github.com/user-attachments/assets/5e1f8d9f-2730-4a0c-a59f-fc74fb0b1021" /># Vector Math
+# Vector Math
 
 Vector Math functions are global methods that perform operations on arrays, treating them as mathematical vectors.
 
