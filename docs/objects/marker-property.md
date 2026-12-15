@@ -84,8 +84,8 @@ thisLayer.marker.key("0").time;
 On a layer, ramp the value of the property from `0` to `100` between two markers identified by name:
 
 ```js
-const m1 = thisLayr.marker.key("Start").time;
-const m2 = thisLayr.marker.key("End").time;
+const m1 = thisLayer.marker.key("Start").time;
+const m2 = thisLayer.marker.key("End").time;
 linear(time, m1, m2, 0, 100);
 ```
 
