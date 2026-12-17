@@ -108,7 +108,7 @@ Represents the value at the current time for the property containing the express
 
 #### Type
 
-A value of the same property type as the property being refrenced.
+A value of the same property type as the property being referenced.
 
 ---
 
