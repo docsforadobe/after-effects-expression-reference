@@ -101,7 +101,7 @@ Array (2- or 3-dimensional)
 #### Example
 
 ```js
-toWorld.effect("Bulge")("Bulge Center")
+toWorld(effect("Bulge")("Bulge Center"))
 ```
 
 ---
