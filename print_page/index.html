@@ -17,7 +17,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -63,7 +63,7 @@
     
       <link rel="stylesheet" href="../docs/_global/css/global-syntax-highlight.css">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -2818,7 +2818,7 @@
 <h4 aria-level="5" id="general-global-description_6">Description<a class="headerlink" href="#general-global-description_6" title="Permanent link">&para;</a></h4>
 <p>Represents the value at the current time for the property containing the expression.</p>
 <h4 aria-level="5" id="general-global-type_6">Type<a class="headerlink" href="#general-global-type_6" title="Permanent link">&para;</a></h4>
-<p>A value of the same property type as the property being refrenced.</p>
+<p>A value of the same property type as the property being referenced.</p>
 <hr />
 <h2 aria-level="3" id="general-global-methods">Methods<a class="headerlink" href="#general-global-methods" title="Permanent link">&para;</a></h2>
 <h3 aria-level="4" id="general-global-comp">comp()<a class="headerlink" href="#general-global-comp" title="Permanent link">&para;</a></h3>
@@ -4502,7 +4502,7 @@ String</p>
 <h3 aria-level="4" id="objects-footage-footagedatakeycount">Footage.dataKeyCount()<a class="headerlink" href="#objects-footage-footagedatakeycount" title="Permanent link">&para;</a></h3>
 <p><code>footage("myFile").dataKeyCount(dataPath)</code></p>
 <h4 aria-level="5" id="objects-footage-description_9">Description<a class="headerlink" href="#objects-footage-description_9" title="Permanent link">&para;</a></h4>
-<p>Returns the number of samples in a specificed dynamic data stream in a MGJSON file.</p>
+<p>Returns the number of samples in a specified dynamic data stream in a MGJSON file.</p>
 <p>Accepts a single array value to define the path in the hierarchy to the desired dynamic data stream.</p>
 <h4 aria-level="5" id="objects-footage-parameters">Parameters<a class="headerlink" href="#objects-footage-parameters" title="Permanent link">&para;</a></h4>
 <table>
@@ -4534,7 +4534,7 @@ String</p>
 <h3 aria-level="4" id="objects-footage-footagedatakeytimes">Footage.dataKeyTimes()<a class="headerlink" href="#objects-footage-footagedatakeytimes" title="Permanent link">&para;</a></h3>
 <p><code>footage("myFile").dataKeyTimes(dataPath[, t0=startTime][, t1=endTime])</code></p>
 <h4 aria-level="5" id="objects-footage-description_10">Description<a class="headerlink" href="#objects-footage-description_10" title="Permanent link">&para;</a></h4>
-<p>Returns the time in seconds for the samples of a specificed dynamic data stream in a MGJSON file.</p>
+<p>Returns the time in seconds for the samples of a specified dynamic data stream in a MGJSON file.</p>
 <p>Optionally specify the time span from which to return samples. By default the time for all samples between <code>startTime</code> and <code>endTime</code> in the dynamicdata stream are returned, as defined by the data stream's <code>samplesTemporalExtent</code> property in the MGJSON file.</p>
 <p>Accepts a single array value to define the path in the hierarchy to the desired dynamic data stream.</p>
 <h4 aria-level="5" id="objects-footage-parameters_1">Parameters<a class="headerlink" href="#objects-footage-parameters_1" title="Permanent link">&para;</a></h4>
@@ -4574,7 +4574,7 @@ String</p>
 <h3 aria-level="4" id="objects-footage-footagedatakeyvalues">Footage.dataKeyValues()<a class="headerlink" href="#objects-footage-footagedatakeyvalues" title="Permanent link">&para;</a></h3>
 <p><code>footage("myFile").dataKeyValues(dataPath[, t0=startTime][, t1=endTime])</code></p>
 <h4 aria-level="5" id="objects-footage-description_11">Description<a class="headerlink" href="#objects-footage-description_11" title="Permanent link">&para;</a></h4>
-<p>Returns the values for the samples of a specificed dynamic data stream in a MGJSON file.</p>
+<p>Returns the values for the samples of a specified dynamic data stream in a MGJSON file.</p>
 <p>Optionally specify the time span from which to return samples. By default the time for all samples between startTime and endTime in the dynamicdata stream are returned, as defined by the data stream's <code>samplesTemporalExtent</code> property in the MGJSON file.</p>
 <p>Accepts a single array value to define the path in the hierarchy to the desired dynamic data stream.</p>
 <h4 aria-level="5" id="objects-footage-parameters_2">Parameters<a class="headerlink" href="#objects-footage-parameters_2" title="Permanent link">&para;</a></h4>
@@ -4614,7 +4614,7 @@ String</p>
 <h3 aria-level="4" id="objects-footage-footagedatavalue">Footage.dataValue()<a class="headerlink" href="#objects-footage-footagedatavalue" title="Permanent link">&para;</a></h3>
 <p><code>footage("myFile").dataValue(dataPath)</code></p>
 <h4 aria-level="5" id="objects-footage-description_12">Description<a class="headerlink" href="#objects-footage-description_12" title="Permanent link">&para;</a></h4>
-<p>Returns the value of specificed static or dynamic data stream in a MGJSON file.</p>
+<p>Returns the value of specified static or dynamic data stream in a MGJSON file.</p>
 <p>Accepts a single array value to define the path in the hierarchy to the desired data stream.</p>
 <h4 aria-level="5" id="objects-footage-parameters_3">Parameters<a class="headerlink" href="#objects-footage-parameters_3" title="Permanent link">&para;</a></h4>
 <table>
@@ -4721,7 +4721,7 @@ String</p>
 <h3 aria-level="4" id="objects-camera-camerahighlightthreshold">Camera.highlightThreshold<a class="headerlink" href="#objects-camera-camerahighlightthreshold" title="Permanent link">&para;</a></h3>
 <p><code>thisLayer.cameraOption.highlightThreshold</code></p>
 <h4 aria-level="5" id="objects-camera-description_7">Description<a class="headerlink" href="#objects-camera-description_7" title="Permanent link">&para;</a></h4>
-<p>Returns the camera highlight threshhold.</p>
+<p>Returns the camera highlight threshold.</p>
 <ul>
 <li>In an 8-bit comp, this value ranges from <code>0</code> to <code>100</code></li>
 <li>In a 16-bit comp, this value ranges from <code>0</code> to <code>32768</code></li>
@@ -6328,7 +6328,7 @@ Optional. Defaults to <code>true</code>.</p>
 <p><code>thisLayer.mask("Mask 1").maskPath.tangentOnPath([percentage=0.5][, t=time])</code></p>
 <h4 aria-level="5" id="objects-path-property-description_8">Description<a class="headerlink" href="#objects-path-property-description_8" title="Permanent link">&para;</a></h4>
 <p>Get the calculated <code>[x, y]</code> coordinates of the outgoing tangent handle for an arbitrary point along a path.</p>
-<p>Tangent coordinate values are offset relative to the parent point's coordinates (i.e. the value [0, 0] creates no curvature at the outgoing tangent). Values will differ from those returned by <code>outTangents()</code> if a user-defined point also exists at that arc-length pecentage.</p>
+<p>Tangent coordinate values are offset relative to the parent point's coordinates (i.e. the value [0, 0] creates no curvature at the outgoing tangent). Values will differ from those returned by <code>outTangents()</code> if a user-defined point also exists at that arc-length percentage.</p>
 <p>The incoming tangent handle is the inverse of this value (multiply the <code>[x, y]</code> coordinates by <code>-1</code>).</p>
 <p>The tangent's parent point is expressed as a percentage of the arc-length of the path. Read the description of the <a href="#objects-path-property-pathpropertypointonpath"><code>pointOnPath()</code></a> method for details about arc-length percentage.</p>
 <p>The linear distance between the parent point's coordinates and <code>tangentOnPath()</code> coordinates will always be <code>1</code>.</p>
@@ -6405,7 +6405,7 @@ Optional. Defaults to <code>true</code>.</p>
 <h4 aria-level="5" id="objects-key-description_2">Description<a class="headerlink" href="#objects-key-description_2" title="Permanent link">&para;</a></h4>
 <p>Returns the value of the keyframe.</p>
 <h4 aria-level="5" id="objects-key-type_2">Type<a class="headerlink" href="#objects-key-type_2" title="Permanent link">&para;</a></h4>
-<p>A value of the same property type as the property being refrenced.</p>
+<p>A value of the same property type as the property being referenced.</p>
 <hr />
 <h2 aria-level="3" id="objects-key-example">Example<a class="headerlink" href="#objects-key-example" title="Permanent link">&para;</a></h2>
 <p>The following expression, when written on an Opacity property with keyframes, ignores the keyframe values and uses only the placement of the keyframes in time to determine where a flash should occur:</p>
@@ -7539,7 +7539,7 @@ Paragraph text extents was added in After Effects 15.1.</p>
 <p>Most of these functions are accessible from the <a href="#text-sourcetext-sourcetextstyle">SourceText.style</a> object in AE 17.0 and later. Where noted, additional methods were added in AE 25.0. The ability to control per-character styling was also added in 25.0. Use the second and third arguments (when available) to control per-character styling.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>When using per-character styling, line breaks and spaces are also considered characters and must be accounted for (or skipped, if desired) when calcuating character indexes.</p>
+<p>When using per-character styling, line breaks and spaces are also considered characters and must be accounted for (or skipped, if desired) when calculating character indexes.</p>
 </div>
 <p>For more info on working with text styles, see:</p>
 <ul>
@@ -8663,7 +8663,7 @@ Paragraph text extents was added in After Effects 15.1.</p>
 <p>This functionality was added in After Effects 25.0.</p>
 </div>
 <h4 aria-level="5" id="text-style-description_55">Description<a class="headerlink" href="#text-style-description_55" title="Permanent link">&para;</a></h4>
-<p>Used to set the Kerning Value at the specifed character index.</p>
+<p>Used to set the Kerning Value at the specified character index.</p>
 <p>This will only affect the Text layer when <a href="#text-style-textstylekerningtype">KerningType</a> is not set for the character index.</p>
 <h4 aria-level="5" id="text-style-parameters_20">Parameters<a class="headerlink" href="#text-style-parameters_20" title="Permanent link">&para;</a></h4>
 <table>
@@ -8702,7 +8702,7 @@ Paragraph text extents was added in After Effects 15.1.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p><code>manual</code> is not a valid value for this method. To set manual kerning, use <a href="#text-style-textstylesetkerning">TextStyle.setKerning()</a>.</p>
-<p>Also, note that automatic kerning will take a precendence over manual kerning.</p>
+<p>Also, note that automatic kerning will take a precedence over manual kerning.</p>
 </div>
 <h4 aria-level="5" id="text-style-parameters_21">Parameters<a class="headerlink" href="#text-style-parameters_21" title="Permanent link">&para;</a></h4>
 <table>
