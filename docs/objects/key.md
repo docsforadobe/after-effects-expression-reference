@@ -53,7 +53,7 @@ Returns the value of the keyframe.
 
 #### Type
 
-A value of the same property type as the property being refrenced.
+A value of the same property type as the property being referenced.
 
 ---
 
