@@ -5,7 +5,7 @@
 Most of these functions are accessible from the [SourceText.style](./sourcetext.md#sourcetextstyle) object in AE 17.0 and later. Where noted, additional methods were added in AE 25.0. The ability to control per-character styling was also added in 25.0. Use the second and third arguments (when available) to control per-character styling.
 
 !!! note
-    When using per-character styling, line breaks and spaces are also considered characters and must be accounted for (or skipped, if desired) when calcuating character indexes.
+    When using per-character styling, line breaks and spaces are also considered characters and must be accounted for (or skipped, if desired) when calculating character indexes.
 
 For more info on working with text styles, see:
 
@@ -1155,7 +1155,7 @@ A [TextStyle object](#text-style).
 
 #### Description
 
-Used to set the Kerning Value at the specifed character index.
+Used to set the Kerning Value at the specified character index.
 
 This will only affect the Text layer when [KerningType](#textstylekerningtype) is not set for the character index.
 
@@ -1188,7 +1188,7 @@ The value will be applied to the entire Text layer unless a start index and numb
 !!! note
     `manual` is not a valid value for this method. To set manual kerning, use [TextStyle.setKerning()](#textstylesetkerning).
 
-    Also, note that automatic kerning will take a precendence over manual kerning.
+    Also, note that automatic kerning will take a precedence over manual kerning.
 
 #### Parameters
 

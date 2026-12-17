@@ -257,7 +257,7 @@ myLayer.toComp(myLayer.mask("Mask 1").maskPath.points()[0]);
 
 Get the calculated `[x, y]` coordinates of the outgoing tangent handle for an arbitrary point along a path.
 
-Tangent coordinate values are offset relative to the parent point's coordinates (i.e. the value [0, 0] creates no curvature at the outgoing tangent). Values will differ from those returned by `outTangents()` if a user-defined point also exists at that arc-length pecentage.
+Tangent coordinate values are offset relative to the parent point's coordinates (i.e. the value [0, 0] creates no curvature at the outgoing tangent). Values will differ from those returned by `outTangents()` if a user-defined point also exists at that arc-length percentage.
 
 The incoming tangent handle is the inverse of this value (multiply the `[x, y]` coordinates by `-1`).
 
