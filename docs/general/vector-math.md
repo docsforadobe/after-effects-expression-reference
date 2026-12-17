@@ -61,7 +61,7 @@ Number or Array
 
 #### Example
 
-Ensure that a wiggled amount never exceeds the 0-100 range:
+Ensure that a wiggled amount never exceeds the 0-500 range:
 
 ```js
 const wiggled = wiggle(0.5, 500);
